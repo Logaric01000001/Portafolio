@@ -3,64 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'">
+<title>Logaric — Linux, software and security</title>
 <meta name="description" content="Logaric: self-taught developer. Small tools for Linux and security, all public.">
 <meta name="color-scheme" content="light dark">
-<title>Logaric — Linux, software and security</title>
+<link rel="canonical" href="https://logaric01000001.github.io/Portafolio/">
+<link rel="alternate" hreflang="en" href="https://logaric01000001.github.io/Portafolio/">
+<link rel="alternate" hreflang="es" href="https://logaric01000001.github.io/Portafolio/es/">
+<link rel="alternate" hreflang="x-default" href="https://logaric01000001.github.io/Portafolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Logaric — Linux, software and security">
+<meta property="og:description" content="Logaric: self-taught developer. Small tools for Linux and security, all public.">
+<meta property="og:url" content="https://logaric01000001.github.io/Portafolio/">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<main>
-<nav aria-label="Language"><a href="es/" lang="es">Español</a></nav>
-
-<h1>Hi, I'm Logaric.</h1>
-<p class="lead">I'm self-taught and I like opening things up to see how they work: Linux, servers, security. I learn by building small tools and writing down what I find.</p>
-<p>These are the projects I'm happiest to show. Everything is public, so you can read the code.</p>
-
-<h2>Projects</h2>
-
-<article>
-<h3><a href="https://github.com/Logaric01000001/antena-arch">Antena</a></h3>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="side">
+<a class="word" href="#init">Logaric</a>
+<nav class="log" aria-label="Sections"><ol>
+<li><a href="#init">00 init</a></li>
+<li><a href="#antena">01 antena</a></li>
+<li><a href="#banco">02 banco</a></li>
+<li><a href="#nota">03 nota</a></li>
+<li><a href="#contacto">04 contacto</a></li>
+</ol></nav>
+<nav class="lang" aria-label="Language"><span aria-current="page">EN</span><span aria-hidden="true">/</span><a href="es/" hreflang="es" lang="es" aria-label="Español">ES</a></nav>
+</header>
+<div class="col">
+<main id="main">
+<section class="hero" id="init" data-s>
+<p class="eyebrow">Logaric — Self-taught · Linux · Servers · Security</p>
+<h1>I <span class="split" data-t="open"><span>open</span></span> things up to see how they work.</h1>
+<p class="lead">Linux, servers, security. I learn by building small tools and writing down what I find.</p>
+<p class="note">These are the projects I'm happiest to show. Everything is public, so you can read the code.</p>
+<p class="stat">5 public projects · 5 known limits</p>
+<div class="cta"><a class="pill" href="#antena">See the projects ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
+</section>
+<section class="scene" id="antena" data-s>
+<span class="rule" data-draw aria-hidden="true"></span>
+<h2 class="eyebrow">01 / Antena</h2>
+<article class="proj xl">
+<div class="name"><h3 class="shell" data-name="Antena"><a href="https://github.com/Logaric01000001/antena-arch"><span>Antena</span></a></h3><span class="tag">Known limit</span></div>
 <p class="stack">Python · GTK4 · NetworkManager</p>
 <p>A desktop app that shows what state your USB Wi-Fi adapter is in, what is missing, and walks you through the setup. It has a GTK interface and a command-line version.</p>
 <p class="limit">Checked on one real adapter (AIC8800D80). The rest of the catalog is only tested with simulations.</p>
-<img src="assets/antena-home.png" width="1040" height="700" alt="Antena showing the diagnostics of a Wi-Fi adapter" loading="lazy">
+<figure class="fig"><img src="assets/antena-home.png" width="1040" height="700" alt="Antena showing the diagnostics of a Wi-Fi adapter" loading="lazy"><figcaption>fig. 1 — antena-home.png · 1040×700</figcaption></figure>
+<a class="repo" href="https://github.com/Logaric01000001/antena-arch">repo<span class="sr"> Antena</span> ↗</a>
 </article>
-
-<article>
-<h3><a href="https://github.com/Logaric01000001/logscope">logscope</a></h3>
+</section>
+<section class="scene" id="banco" data-s>
+<span class="rule" data-draw aria-hidden="true"></span>
+<h2 class="eyebrow">02 / Test bench</h2>
+<article class="proj row">
+<span class="idx">02.1</span>
+<div class="name"><h3 class="shell" data-name="logscope"><a href="https://github.com/Logaric01000001/logscope"><span>logscope</span></a></h3><span class="tag">Known limit</span></div>
 <p class="stack">Python · CLI</p>
 <p>Reads an SSH log and tells you who is trying to get in: which IPs fail most, which usernames they try, and logins that worked after earlier failures.</p>
 <p class="limit">Tested on a synthetic sample, not on large production logs.</p>
+<a class="repo" href="https://github.com/Logaric01000001/logscope">repo<span class="sr"> logscope</span> ↗</a>
 </article>
-
-<article>
-<h3><a href="https://github.com/Logaric01000001/archcheck">archcheck</a></h3>
+<article class="proj row">
+<span class="idx">02.2</span>
+<div class="name"><h3 class="shell" data-name="archcheck"><a href="https://github.com/Logaric01000001/archcheck"><span>archcheck</span></a></h3><span class="tag">Known limit</span></div>
 <p class="stack">Python · CLI · Arch Linux</p>
 <p>One command that checks an Arch system: orphan packages, failed services, pending updates, leftover .pacnew files and disk space. It only reports; it never changes anything.</p>
 <p class="limit">The pacman checks are tested with simulated output, not on many real installs yet.</p>
+<a class="repo" href="https://github.com/Logaric01000001/archcheck">repo<span class="sr"> archcheck</span> ↗</a>
 </article>
-
-<article>
-<h3><a href="https://github.com/Logaric01000001/MyDotfiles">MyDotfiles</a></h3>
+<article class="proj row">
+<span class="idx">02.3</span>
+<div class="name"><h3 class="shell" data-name="MyDotfiles"><a href="https://github.com/Logaric01000001/MyDotfiles"><span>MyDotfiles</span></a></h3><span class="tag">Known limit</span></div>
 <p class="stack">Arch Linux · Niri · Bash</p>
 <p>My Arch setup (Niri, Noctalia, Kitty, Zsh) with an installer. It is meant as a reference: read it and copy what you like.</p>
 <p class="limit">The installer changes packages and services, so read it before running it.</p>
+<a class="repo" href="https://github.com/Logaric01000001/MyDotfiles">repo<span class="sr"> MyDotfiles</span> ↗</a>
 </article>
-
-<article>
-<h3><a href="https://github.com/Logaric01000001/EM">EM</a></h3>
+<article class="proj row">
+<span class="idx">02.4</span>
+<div class="name"><h3 class="shell" data-name="EM"><a href="https://github.com/Logaric01000001/EM"><span>EM</span></a></h3><span class="tag">Known limit</span></div>
 <p class="stack">JavaScript · Express</p>
 <p>A small Express prototype that receives emergency-admission events, checks insurance policy records and builds the notifications.</p>
 <p class="limit">A learning project with synthetic data. No authentication, not for real use.</p>
+<a class="repo" href="https://github.com/Logaric01000001/EM">repo<span class="sr"> EM</span> ↗</a>
 </article>
-
-<h2>Writing</h2>
-<p>Why seeing a USB ID does not mean a Wi-Fi adapter works: <a href="https://github.com/Logaric01000001/Logaric01000001/blob/main/notes/wifi-detection-vs-support.md">read the note.</a></p>
-
-<h2>Contact</h2>
-<p>I'm on GitHub. If you find a bug or have a question about any project, open an issue. English or Spanish is fine. <a href="https://github.com/Logaric01000001">github.com/Logaric01000001</a></p>
+</section>
+<section class="scene inv" id="nota" data-s>
+<p class="eyebrow">03 / Writing</p>
+<h2>Seeing a USB ID does not mean a Wi-Fi adapter works.</h2>
+<a class="tl" href="https://github.com/Logaric01000001/Logaric01000001/blob/main/notes/wifi-detection-vs-support.md">Read the note ↗</a>
+</section>
+<section class="scene end" id="contacto" data-s>
+<p class="eyebrow">04 / Contact</p>
+<h2>5 projects. 5 known limits. All public.</h2>
+<p>I'm on GitHub. If you find a bug or have a question about any project, open an issue. English or Spanish is fine.</p>
+<a class="pill" href="https://github.com/Logaric01000001">Open an issue on GitHub ↗</a><br>
+<a class="tl" href="https://github.com/Logaric01000001">github.com/Logaric01000001</a>
+</section>
 </main>
-<footer><p>Plain HTML and CSS, no trackers. <a href="https://github.com/Logaric01000001/Portafolio">Source</a></p></footer>
+<footer><p>Plain HTML and CSS, ~1 KB of JS, no trackers. <a href="https://github.com/Logaric01000001/Portafolio">Source</a></p></footer>
+</div>
+</div>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Logaric — portfolio
 
-A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Static HTML and CSS; no build step, external fonts, analytics or dependencies.
+A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Static HTML, CSS and ~1 KB of JS; no build step, external fonts, analytics or dependencies.
 
 ## Preview
 
