@@ -1,6 +1,6 @@
 # Logaric — portfolio
 
-A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Hand-written HTML, CSS and JS (12.2 KB of JS, 13.3 KB of CSS, 40.8 KB of self-hosted woff2 fonts, unminified); no build step, CDN, analytics or dependencies. The hero is a WebGL lid drawn by hand (`docs/js/lid.js` + `lid-worker.js`) with lite and poster fallbacks.
+A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Hand-written HTML, CSS and JS (12.2 KB of JS, 21.4 KB of CSS, 40.8 KB of self-hosted woff2 fonts, unminified); no build step, CDN, analytics or dependencies. The hero is a WebGL lid drawn by hand (`docs/js/lid.js` + `lid-worker.js`) with lite and poster fallbacks.
 
 ## Preview
 

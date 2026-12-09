@@ -7,7 +7,7 @@ uniform vec3 kc,kb,kt,kl;
 out vec4 o;
 float hs(vec2 c){vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
 float ln(float d,float w){float a=fwidth(d)+1e-4;return 1.-smoothstep(w-a,w+a,d);}
-float sb(vec2 p,vec4 b){vec2 d=abs(p-b.xy-b.zw*.5)-b.zw*.5;return length(max(d,0.))+min(max(d.x,d.y),0.);}
+float sb(vec2 p,vec4 b){vec2 d=abs(p-b.xy-b.zw*.5)-b.zw*.5+18.;return length(max(d,0.))+min(max(d.x,d.y),0.)-18.;}
 vec3 board(vec2 p){
   vec2 g=p/24.,c=floor(g),q=(fract(g)-.5)*24.;float r=hs(c),d=99.;
   if(r>.15&&r<.45)d=abs(q.y);else if(r>=.45&&r<.75)d=abs(q.x);
