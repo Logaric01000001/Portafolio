@@ -6,7 +6,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'">
 <title>Logaric — Linux, software y seguridad</title>
 <meta name="description" content="Logaric: desarrollador autodidacta. Herramientas pequeñas para Linux y seguridad, todas públicas.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0c0e">
 <link rel="canonical" href="https://logaric01000001.github.io/Portafolio/es/">
 <link rel="alternate" hreflang="en" href="https://logaric01000001.github.io/Portafolio/">
 <link rel="alternate" hreflang="es" href="https://logaric01000001.github.io/Portafolio/es/">
@@ -16,96 +17,130 @@
 <meta property="og:description" content="Logaric: desarrollador autodidacta. Herramientas pequeñas para Linux y seguridad, todas públicas.">
 <meta property="og:url" content="https://logaric01000001.github.io/Portafolio/es/">
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="preload" href="../fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
-<script src="../app.js" defer></script>
+<script src="../js/boot.js"></script>
+<script type="module" src="../js/core.js"></script>
+<link rel="modulepreload" href="../js/scenes.js">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="wrap">
-<header class="side">
+<header class="bar dk">
 <a class="word" href="#init">Logaric</a>
-<nav class="log" aria-label="Secciones"><ol>
-<li><a href="#init">00 init</a></li>
-<li><a href="#antena">01 antena</a></li>
-<li><a href="#banco">02 banco</a></li>
-<li><a href="#nota">03 nota</a></li>
-<li><a href="#contacto">04 contacto</a></li>
-</ol></nav>
-<nav class="lang" aria-label="Idioma"><a href="../" hreflang="en" lang="en" aria-label="English">EN</a><span aria-hidden="true">/</span><span aria-current="page">ES</span></nav>
+<nav class="ix" aria-label="Secciones"><ol><li><a href="#init" aria-current="true">00 init</a></li><li><a href="#placa">01 placa</a></li><li><a href="#antena">02 antena</a></li><li><a href="#consola">03 consola</a></li><li><a href="#escritorio">04 escritorio</a></li><li><a href="#flujo">05 flujo</a></li><li><a href="#nota">06 nota</a></li><li><a href="#contacto">07 contacto</a></li></ol></nav>
+<nav class="lang" aria-label="Idioma"><span aria-current="page">ES</span><span aria-hidden="true">/</span><a href="../" hreflang="en" lang="en" aria-label="English">EN</a></nav>
 </header>
-<div class="col">
 <main id="main">
-<section class="hero" id="init" data-s>
-<p class="eyebrow">Logaric — Autodidacta · Linux · Servidores · Seguridad</p>
-<h1><span class="ln"><span><span class="split" data-t="Abro"><span>Abro</span></span> las</span></span> <span class="ln"><span>cosas para</span></span> <span class="ln"><span>ver cómo</span></span> <span class="ln"><span>funcionan.</span></span></h1>
-<p class="lead">Linux, servidores, seguridad. Aprendo construyendo herramientas pequeñas y anotando lo que descubro.</p>
-<p class="note">Estos son los proyectos que más me gusta mostrar. Todo es público, así que puedes leer el código.</p>
-<p class="stat">5 proyectos públicos · 5 límites conocidos</p>
-<div class="cta"><a class="pill" href="#antena">Ver los proyectos ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
+<section class="dk" id="init" data-s>
+<span id="placa" aria-hidden="true"></span>
+<div class="stage">
+<canvas id="lid" aria-hidden="true"></canvas>
+<div class="copy">
+<p class="eyebrow up">Logaric — Autodidacta · Linux · Servidores · Seguridad</p>
+<h1><span class="ln"><span class="sp" data-t="Abro las"><span>Abro las</span></span></span> <span class="ln dn">cosas para</span> <span class="ln dn">ver cómo</span> <span class="ln dn">funcionan.</span></h1>
+<p class="lead dn">Linux, servidores, seguridad. Aprendo construyendo herramientas pequeñas y anotando lo que descubro.</p>
+<p class="stat dn">5 proyectos públicos · 5 límites conocidos</p>
+<div class="cta dn"><a class="pill" href="#placa">Ver los proyectos ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
+</div>
+<div class="placa">
+<p class="eyebrow">01 / Proyectos</p>
+<ol aria-label="Proyectos"><li data-k="0" class="c-antena"><a class="chip" href="#antena"><span class="cn">Antena</span><span class="cs">Python · GTK4 · NetworkManager</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="1" class="c-logscope"><a class="chip" href="#logscope"><span class="cn">logscope</span><span class="cs">Python · CLI</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="2" class="c-archcheck"><a class="chip" href="#archcheck"><span class="cn">archcheck</span><span class="cs">Python · CLI · Arch Linux</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="3" class="c-mydotfiles"><a class="chip" href="#mydotfiles"><span class="cn">MyDotfiles</span><span class="cs">Arch Linux · Niri · Bash</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="4" class="c-em"><a class="chip" href="#em"><span class="cn">EM</span><span class="cs">JavaScript · Express</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li></ol>
+<p class="pnote">Estos son los proyectos que más me gusta mostrar. Todo es público, así que puedes leer el código.</p>
+</div>
+</div>
 </section>
 <section class="scene" id="antena" data-s>
-<span class="rule" data-draw aria-hidden="true"></span>
-<h2 class="eyebrow">01 / Antena</h2>
+<div class="ant">
+<h2 class="eyebrow scan">02 / Antena</h2>
 <article class="proj xl">
-<div class="name"><h3 class="shell" data-name="Antena"><a href="https://github.com/Logaric01000001/antena-arch"><span>Antena</span></a></h3><span class="tag">Límite conocido</span></div>
+<h3 class="pn"><a href="https://github.com/Logaric01000001/antena-arch">Antena</a></h3>
 <p class="stack">Python · GTK4 · NetworkManager</p>
 <p>Una aplicación de escritorio que muestra en qué estado está tu adaptador Wi-Fi USB, qué le falta y te guía en la configuración. Tiene interfaz GTK y versión de línea de comandos.</p>
-<p class="limit">Verificada con un adaptador real (AIC8800D80). El resto del catálogo solo se probó con simulaciones.</p>
-<figure class="fig"><img src="../assets/antena-home.png" width="1040" height="700" alt="Antena mostrando el diagnóstico de un adaptador Wi-Fi" loading="lazy"><figcaption>fig. 1 — antena-home.png · 1040×700</figcaption></figure>
+<p class="limit" id="antena-limit"><span class="lb"><i class="led"></i>Límite conocido</span>Verificada con un adaptador real (AIC8800D80). El resto del catálogo solo se probó con simulaciones.</p>
 <a class="repo" href="https://github.com/Logaric01000001/antena-arch">repo<span class="sr"> Antena</span> ↗</a>
 </article>
+<figure class="dev"><div class="frame"><a href="../assets/antena-home.png"><img src="../assets/antena-home.png" width="1040" height="700" alt="Antena mostrando el diagnóstico de un adaptador Wi-Fi" loading="lazy"></a><span class="veil" aria-hidden="true"></span><svg class="dr" aria-hidden="true"><rect pathLength="1"/></svg></div>
+<p class="cota" aria-hidden="true"><span>↔ 1040 × 700 px</span></p>
+<figcaption>fig. 1 — antena-home.png</figcaption></figure>
+<figure class="term win dk" data-term><figcaption class="tb"><span>tty0 — antena</span><span>salida de ejemplo · adaptador simulado</span></figcaption><pre><code><span class="l"><span class="p">$</span> antena --diagnose</span><span class="l"><span class="m">[OK]</span> Componente privilegiado
+        pkexec + antena-helper</span><span class="l"><span class="m">[OK]</span> NetworkManager
+        running</span><span class="l"><span class="m">[OK]</span> Dispositivo presente
+        a69c:8d83</span><span class="l"><span class="m">[OK]</span> Identificación
+        AIC8800D80 · confirmed</span><span class="l"><span class="m">[OK]</span> Dependencias del sistema
+        kernel 7.2.11-arch1-1</span><span class="l"><span class="m">[OK]</span> Modo de almacenamiento
+        operational</span><span class="l"><span class="m">[OK]</span> Controlador instalado
+        aic8800_fdrv</span><span class="l"><span class="m">[OK]</span> Encabezados del kernel
+        linux-headers</span><span class="l"><span class="m">[OK]</span> Estado de DKMS
+        6.4.3.0@7.2.11-arch1-1: installed</span><span class="l"><span class="m">[OK]</span> Firmware
+        /usr/lib/firmware/aic8800D80</span><span class="l"><span class="m">[OK]</span> Controlador cargado
+        aic8800_fdrv</span><span class="l"><span class="m">[OK]</span> Interfaz inalámbrica
+        wlan1 · phy1</span><span class="l"><span class="m">[OK]</span> Bloqueo de radio
+        phy1</span><span class="l"><span class="m">[OK]</span> Gestión de NetworkManager
+        disconnected</span><span class="l"><span class="m">[OK]</span> Kernel probado
+        7.2.11-arch1-1</span><span class="l f">No hemos encontrado problemas.<i class="caret">▍</i></span></code></pre></figure>
+</div>
 </section>
-<section class="scene" id="banco" data-s>
-<span class="rule" data-draw aria-hidden="true"></span>
-<h2 class="eyebrow">02 / Banco de pruebas</h2>
-<article class="proj row">
-<span class="idx">02.1</span>
-<div class="name"><h3 class="shell" data-name="logscope"><a href="https://github.com/Logaric01000001/logscope"><span>logscope</span></a></h3><span class="tag">Límite conocido</span></div>
-<p class="stack">Python · CLI</p>
-<p>Lee un log de SSH y te dice quién intenta entrar: qué IPs fallan más, qué usuarios prueban y qué accesos funcionaron después de fallos previos.</p>
-<p class="limit">Probado con una muestra sintética, no con logs grandes de producción.</p>
-<a class="repo" href="https://github.com/Logaric01000001/logscope">repo<span class="sr"> logscope</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.2</span>
-<div class="name"><h3 class="shell" data-name="archcheck"><a href="https://github.com/Logaric01000001/archcheck"><span>archcheck</span></a></h3><span class="tag">Límite conocido</span></div>
-<p class="stack">Python · CLI · Arch Linux</p>
-<p>Un comando que revisa un sistema Arch: paquetes huérfanos, servicios fallidos, actualizaciones pendientes, archivos .pacnew y espacio en disco. Solo informa; nunca cambia nada.</p>
-<p class="limit">Los chequeos de pacman se probaron con salidas simuladas, todavía no en muchas instalaciones reales.</p>
-<a class="repo" href="https://github.com/Logaric01000001/archcheck">repo<span class="sr"> archcheck</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.3</span>
-<div class="name"><h3 class="shell" data-name="MyDotfiles"><a href="https://github.com/Logaric01000001/MyDotfiles"><span>MyDotfiles</span></a></h3><span class="tag">Límite conocido</span></div>
-<p class="stack">Arch Linux · Niri · Bash</p>
-<p>Mi entorno de Arch (Niri, Noctalia, Kitty, Zsh) con un instalador. Es una referencia: léelo y copia lo que te guste.</p>
-<p class="limit">El instalador cambia paquetes y servicios, así que léelo antes de ejecutarlo.</p>
-<a class="repo" href="https://github.com/Logaric01000001/MyDotfiles">repo<span class="sr"> MyDotfiles</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.4</span>
-<div class="name"><h3 class="shell" data-name="EM"><a href="https://github.com/Logaric01000001/EM"><span>EM</span></a></h3><span class="tag">Límite conocido</span></div>
-<p class="stack">JavaScript · Express</p>
-<p>Un prototipo pequeño en Express que recibe eventos de admisión de emergencia, consulta registros de pólizas y construye las notificaciones.</p>
-<p class="limit">Proyecto de aprendizaje con datos sintéticos. Sin autenticación, no apto para uso real.</p>
-<a class="repo" href="https://github.com/Logaric01000001/EM">repo<span class="sr"> EM</span> ↗</a>
-</article>
+<section class="scene con" id="consola" data-s>
+<div class="cs">
+<h2 class="eyebrow scan">03 / Consola</h2>
+<div class="tabs" role="tablist" aria-label="Sesiones de terminal"><button type="button" role="tab" id="tab1" aria-selected="true" aria-controls="ses1">tty1 logscope</button><button type="button" role="tab" id="tab2" aria-selected="false" tabindex="-1" aria-controls="ses2">tty2 archcheck</button></div>
+<div class="sg">
+<div class="ses" id="ses1"><article class="proj" id="logscope"><h3 class="pn"><a href="https://github.com/Logaric01000001/logscope">logscope</a></h3><p class="stack">Python · CLI</p><p>Lee un log de SSH y te dice quién intenta entrar: qué IPs fallan más, qué usuarios prueban y qué accesos funcionaron después de fallos previos.</p><p class="limit" id="logscope-limit"><span class="lb"><i class="led"></i>Límite conocido</span>Probado con una muestra sintética, no con logs grandes de producción.</p><a class="repo" href="https://github.com/Logaric01000001/logscope">repo<span class="sr"> logscope</span> ↗</a></article><figure class="term win dk"><figcaption class="tb"><span>tty1 — logscope</span><span>salida de ejemplo · datos sintéticos — no es una ejecución real</span></figcaption><pre><code><span class="l"><span class="p">$</span> python3 -m logscope tests/sample_auth.log</span><span class="l">SSH events matched:   10
+Failed attempts:      7
+Accepted logins:      2</span><span class="l">Top source IPs (failed attempts):
+      <b class="h">5  203.0.113.7</b>
+      1  198.51.100.4
+      1  203.0.113.99</span><span class="l">Top usernames tried:
+      3  root
+      1  admin
+      1  test
+      1  alice
+      1  oracle</span><span class="l">IPs at or above 5 failures: <b class="h">203.0.113.7</b></span><span class="l">Accepted logins from an IP that failed earlier (review manually):
+  <b class="h">Dec  9 10:02:30  alice from 198.51.100.4 (1 failures before)</b></span><span class="l f"><span class="p">$</span> <i class="caret">▍</i></span></code></pre></figure><p class="ann"># una pista para revisar, no una prueba de intrusión</p></div>
+<div class="ses" id="ses2"><article class="proj" id="archcheck"><h3 class="pn"><a href="https://github.com/Logaric01000001/archcheck">archcheck</a></h3><p class="stack">Python · CLI · Arch Linux</p><p>Un comando que revisa un sistema Arch: paquetes huérfanos, servicios fallidos, actualizaciones pendientes, archivos .pacnew y espacio en disco. Solo informa; nunca cambia nada.</p><p class="limit" id="archcheck-limit"><span class="lb"><i class="led"></i>Límite conocido</span>Los chequeos de pacman se probaron con salidas simuladas, todavía no en muchas instalaciones reales.</p><a class="repo" href="https://github.com/Logaric01000001/archcheck">repo<span class="sr"> archcheck</span> ↗</a></article><figure class="term win dk"><figcaption class="tb"><span>tty2 — archcheck</span><span>salida de ejemplo · datos sintéticos — no es una ejecución real</span></figcaption><pre><code><span class="l"><span class="p">$</span> python3 -m archcheck</span><span class="l"><b class="h">[warn]</b> orphans       2 orphaned package(s)
+         - example-lib
+         - example-tool</span><span class="l"><span class="m">[ ok ]</span> failed-units  no failed systemd units</span><span class="l"><b class="h">[warn]</b> updates       2 update(s) pending
+         - example-pkg 1.0-1 -&gt; 1.1-1
+         - example-core 2.3-1 -&gt; 2.4-1</span><span class="l"><span class="m">[ ok ]</span> foreign       0 package(s) not from the official repos</span><span class="l"><b class="h">[warn]</b> pacnew        1 config file(s) to review
+         - /etc/pacman.conf.pacnew</span><span class="l"><span class="m">[ ok ]</span> disk          / is 42% full</span><span class="l"><span class="p">$</span> echo $?
+1</span><span class="l f"><span class="p">$</span> <i class="caret">▍</i></span></code></pre></figure><p class="ann"># solo informa; no cambia nada</p></div>
+</div>
+</div>
 </section>
-<section class="scene inv" id="nota" data-s data-draw>
-<p class="eyebrow">03 / Escritos</p>
-<h2 class="rv"><span class="ln"><span>Ver un ID USB</span></span> <span class="ln"><span>no significa que</span></span> <span class="ln"><span>un adaptador Wi-Fi funcione.</span></span></h2>
+<section class="scene desk" id="escritorio" data-s>
+<div class="ds">
+<h2 class="eyebrow scan">04 / Escritorio</h2>
+<div class="niri" id="mydotfiles" tabindex="0" role="region" aria-label="Ilustración del escritorio de MyDotfiles, columnas con desplazamiento"><p class="ws" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></p><ol class="strip"><li class="col"><div class="cb">kitty</div><div><p class="pr" aria-hidden="true"><span class="p">~ ❯</span> <i class="caret">▍</i></p><h3 class="pn"><a href="https://github.com/Logaric01000001/MyDotfiles">MyDotfiles</a></h3><p class="stack">Arch Linux · Niri · Bash</p><p>Mi entorno de Arch (Niri, Noctalia, Kitty, Zsh) con un instalador. Es una referencia: léelo y copia lo que te guste.</p></div></li><li class="col"><div class="cb">README.md</div><div><dl><dt>Escritorio</dt><dd>config.kdl, noctalia/, rofi/</dd><dt>Terminal y shell</dt><dd>kitty/, zsh/, shell/, fastfetch/</dd><dt>Apariencia</dt><dd>gtk/, Kvantum/, wallpapers/</dd><dt>Utilidades</dt><dd>scripts/</dd><dt>Sistema</dt><dd>systemd/</dd></dl></div></li><li class="col"><div class="cb">install.sh</div><div><p class="limit" id="mydotfiles-limit"><span class="lb"><i class="led"></i>Límite conocido</span>El instalador cambia paquetes y servicios, así que léelo antes de ejecutarlo.</p></div></li><li class="col"><div class="cb">github.com</div><div><a class="repo big" href="https://github.com/Logaric01000001/MyDotfiles">repo<span class="sr"> MyDotfiles</span> ↗</a></div></li></ol></div>
+<p class="lab">ilustración · no es una captura</p>
+</div>
+</section>
+<section class="scene flow" id="flujo" data-s>
+<h2 class="eyebrow scan">05 / Flujo</h2>
+<div class="fl">
+<article class="proj" id="em"><h3 class="pn"><a href="https://github.com/Logaric01000001/EM">EM</a></h3><p class="stack">JavaScript · Express</p><p>Un prototipo pequeño en Express que recibe eventos de admisión de emergencia, consulta registros de pólizas y construye las notificaciones.</p><p class="limit" id="em-limit"><span class="lb"><i class="led"></i>Límite conocido</span>Proyecto de aprendizaje con datos sintéticos. Sin autenticación, no apto para uso real.</p><a class="repo" href="https://github.com/Logaric01000001/EM">repo<span class="sr"> EM</span> ↗</a></article>
+<figure class="fig"><svg viewBox="0 0 320 288" role="img" aria-label="Flujo del evento: una solicitud POST llega al servidor, el servidor consulta los registros de pólizas y devuelve dos notificaciones."><path class="tr" d="M20 36V252"/><path id="ep" d="M20 36V252"/><rect class="nb" x="44" y="6" width="272" height="60"/><text class="nt" x="58" y="32">POST /api/webhook/emergencia</text><text class="ns" x="58" y="50">pacienteId · diagnostico · hospital</text><rect class="nb" x="44" y="114" width="272" height="60"/><text class="nt" x="58" y="140">registros de pólizas</text><text class="ns" x="58" y="158">archivos JSON locales</text><rect class="nb" x="44" y="222" width="272" height="60"/><text class="nt" x="58" y="248">notificaciones</text><text class="ns" x="58" y="266">hospital + aseguradora</text><circle class="nd" cx="20" cy="36" r="5"/><circle class="nd" cx="20" cy="144" r="5"/><circle class="nd" cx="20" cy="252" r="5"/><g class="pk"><circle class="pg" r="12"/><circle r="5"/></g></svg><figcaption>ilustración · datos sintéticos, no para uso real</figcaption></figure>
+<figure class="term win dk"><figcaption class="tb"><span>solicitud</span><span>plantilla de solicitud · datos sintéticos, no para uso real</span></figcaption><pre><code>POST /api/webhook/emergencia
+{
+  "pacienteId": "SYNTHETIC-0001",
+  "diagnostico": "synthetic diagnosis",
+  "hospital": "Demo facility"
+}</code></pre></figure>
+<p class="ann">Las dos notificaciones vuelven a la interfaz web. No es una entrega a sistemas reales de hospitales ni aseguradoras.</p>
+</div>
+</section>
+<section class="scene say" id="nota" data-s>
+<p class="eyebrow">06 / Escritos</p>
+<p class="sh" aria-hidden="true">$ lsusb<br>… ID ····:····</p>
+<h2 class="scan"><span class="ln">Ver un ID USB</span> <span class="ln">no significa que</span> <span class="ln">un adaptador Wi-Fi funcione.</span></h2>
 <a class="tl" href="https://github.com/Logaric01000001/Logaric01000001/blob/main/notes/wifi-detection-vs-support.md">Lee la nota ↗</a>
-</section>
-<section class="scene end" id="contacto" data-s>
-<p class="eyebrow">04 / Contacto</p>
-<h2 class="rv" data-draw><span class="ln"><span>5</span></span> <span class="ln"><span>proyectos.</span></span> <span class="ln"><span>5</span></span> <span class="ln"><span>límites.</span></span> <span class="fin"><span class="ln"><span>Todo</span></span> <span class="ln"><span>público.</span></span></span></h2>
+</section><section class="scene end" id="contacto" data-s>
+<p class="eyebrow">07 / Contacto</p>
+<h2 class="scan"><span class="l">5</span> <span class="l">proyectos.</span> <span class="l">5</span> <span class="l">límites</span> <span class="l">conocidos.</span> <span class="l">Todo</span> <span class="l">público.</span></h2>
+<ol class="leds" aria-label="Límites conocidos"><li><a href="#antena-limit"><i class="led"></i><span>Antena</span></a></li><li><a href="#logscope-limit"><i class="led"></i><span>logscope</span></a></li><li><a href="#archcheck-limit"><i class="led"></i><span>archcheck</span></a></li><li><a href="#mydotfiles-limit"><i class="led"></i><span>MyDotfiles</span></a></li><li><a href="#em-limit"><i class="led"></i><span>EM</span></a></li></ol>
 <p>Estoy en GitHub. Si encuentras un error o tienes una duda sobre algún proyecto, abre un issue. Puedes escribir en español o inglés.</p>
 <a class="pill" href="https://github.com/Logaric01000001">Abre un issue en GitHub ↗</a><br>
 <a class="tl" href="https://github.com/Logaric01000001">github.com/Logaric01000001</a>
-</section>
-</main>
-<footer><p>HTML y CSS simples, ~1 KB de JS, sin rastreadores. <a href="https://github.com/Logaric01000001/Portafolio">Código</a></p></footer>
-</div>
-</div>
+</section></main>
+<footer class="foot"><p>HTML, CSS y JS escritos a mano: 17.7 KB de JS, 19.1 KB de CSS, 40.8 KB de fuentes, sin minificar. Sin librerías, sin rastreadores. <a href="https://github.com/Logaric01000001/Portafolio">Código</a></p></footer>
 </body>
 </html>

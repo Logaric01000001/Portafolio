@@ -1,6 +1,6 @@
 # Logaric — portfolio
 
-A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Static HTML, CSS and ~1 KB of JS; no build step, external fonts, analytics or dependencies.
+A bilingual personal portfolio: a single plain page per language, with my projects and a link to my writing. Hand-written HTML, CSS and JS (12.2 KB of JS, 13.3 KB of CSS, 40.8 KB of self-hosted woff2 fonts, unminified); no build step, CDN, analytics or dependencies. The hero is a WebGL lid drawn by hand (`docs/js/lid.js` + `lid-worker.js`) with lite and poster fallbacks.
 
 ## Preview
 
@@ -18,8 +18,10 @@ In repository Settings → Pages, select **Deploy from a branch**, then **main /
 
 - `docs/index.html`: English portfolio.
 - `docs/es/index.html`: Spanish portfolio.
-- `docs/style.css`: responsive layout with light and dark themes and visible keyboard focus.
-- `docs/assets/`: SVG favicon and a screenshot from Antena.
+- `docs/style.css`: dark-first tokens (light theme via `prefers-color-scheme`), visible keyboard focus.
+- `docs/js/`: `boot.js` (effects level), `core.js`, `scenes.js`, `lid.js` and `lid-worker.js`.
+- `docs/fonts/`: Anybody and Fragment Mono subsets (OFL 1.1, licenses included).
+- `docs/assets/`: SVG favicon and a screenshot from Antena and the poster SVG of the lid.
 - `Proyectos/Update/update.py`: original Arch maintenance script, preserved unchanged. It can change mirrors, upgrade packages and remove orphans/cache; inspect it before use. It is not invoked by the website.
 
 Project claims link to public source. Antena's hardware limitations and EM's prototype status are explicit. No private project or personal contact data is included.

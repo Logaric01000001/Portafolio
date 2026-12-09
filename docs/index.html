@@ -6,7 +6,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'">
 <title>Logaric — Linux, software and security</title>
 <meta name="description" content="Logaric: self-taught developer. Small tools for Linux and security, all public.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0c0e">
 <link rel="canonical" href="https://logaric01000001.github.io/Portafolio/">
 <link rel="alternate" hreflang="en" href="https://logaric01000001.github.io/Portafolio/">
 <link rel="alternate" hreflang="es" href="https://logaric01000001.github.io/Portafolio/es/">
@@ -16,96 +17,130 @@
 <meta property="og:description" content="Logaric: self-taught developer. Small tools for Linux and security, all public.">
 <meta property="og:url" content="https://logaric01000001.github.io/Portafolio/">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<script src="js/boot.js"></script>
+<script type="module" src="js/core.js"></script>
+<link rel="modulepreload" href="js/scenes.js">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="side">
+<header class="bar dk">
 <a class="word" href="#init">Logaric</a>
-<nav class="log" aria-label="Sections"><ol>
-<li><a href="#init">00 init</a></li>
-<li><a href="#antena">01 antena</a></li>
-<li><a href="#banco">02 banco</a></li>
-<li><a href="#nota">03 nota</a></li>
-<li><a href="#contacto">04 contacto</a></li>
-</ol></nav>
+<nav class="ix" aria-label="Sections"><ol><li><a href="#init" aria-current="true">00 init</a></li><li><a href="#placa">01 board</a></li><li><a href="#antena">02 antena</a></li><li><a href="#consola">03 console</a></li><li><a href="#escritorio">04 desktop</a></li><li><a href="#flujo">05 flow</a></li><li><a href="#nota">06 note</a></li><li><a href="#contacto">07 contact</a></li></ol></nav>
 <nav class="lang" aria-label="Language"><span aria-current="page">EN</span><span aria-hidden="true">/</span><a href="es/" hreflang="es" lang="es" aria-label="Español">ES</a></nav>
 </header>
-<div class="col">
 <main id="main">
-<section class="hero" id="init" data-s>
-<p class="eyebrow">Logaric — Self-taught · Linux · Servers · Security</p>
-<h1><span class="ln"><span>I <span class="split" data-t="open"><span>open</span></span></span></span> <span class="ln"><span>things up</span></span> <span class="ln"><span>to see how</span></span> <span class="ln"><span>they work.</span></span></h1>
-<p class="lead">Linux, servers, security. I learn by building small tools and writing down what I find.</p>
-<p class="note">These are the projects I'm happiest to show. Everything is public, so you can read the code.</p>
-<p class="stat">5 public projects · 5 known limits</p>
-<div class="cta"><a class="pill" href="#antena">See the projects ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
+<section class="dk" id="init" data-s>
+<span id="placa" aria-hidden="true"></span>
+<div class="stage">
+<canvas id="lid" aria-hidden="true"></canvas>
+<div class="copy">
+<p class="eyebrow up">Logaric — Self-taught · Linux · Servers · Security</p>
+<h1><span class="ln"><span class="sp" data-t="I open"><span>I open</span></span></span> <span class="ln dn">things up</span> <span class="ln dn">to see how</span> <span class="ln dn">they work.</span></h1>
+<p class="lead dn">Linux, servers, security. I learn by building small tools and writing down what I find.</p>
+<p class="stat dn">5 public projects · 5 known limits</p>
+<div class="cta dn"><a class="pill" href="#placa">See the projects ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
+</div>
+<div class="placa">
+<p class="eyebrow">01 / Projects</p>
+<ol aria-label="Projects"><li data-k="0" class="c-antena"><a class="chip" href="#antena"><span class="cn">Antena</span><span class="cs">Python · GTK4 · NetworkManager</span><span class="cl"><i class="led"></i>1 known limit</span></a></li><li data-k="1" class="c-logscope"><a class="chip" href="#logscope"><span class="cn">logscope</span><span class="cs">Python · CLI</span><span class="cl"><i class="led"></i>1 known limit</span></a></li><li data-k="2" class="c-archcheck"><a class="chip" href="#archcheck"><span class="cn">archcheck</span><span class="cs">Python · CLI · Arch Linux</span><span class="cl"><i class="led"></i>1 known limit</span></a></li><li data-k="3" class="c-mydotfiles"><a class="chip" href="#mydotfiles"><span class="cn">MyDotfiles</span><span class="cs">Arch Linux · Niri · Bash</span><span class="cl"><i class="led"></i>1 known limit</span></a></li><li data-k="4" class="c-em"><a class="chip" href="#em"><span class="cn">EM</span><span class="cs">JavaScript · Express</span><span class="cl"><i class="led"></i>1 known limit</span></a></li></ol>
+<p class="pnote">These are the projects I'm happiest to show. Everything is public, so you can read the code.</p>
+</div>
+</div>
 </section>
 <section class="scene" id="antena" data-s>
-<span class="rule" data-draw aria-hidden="true"></span>
-<h2 class="eyebrow">01 / Antena</h2>
+<div class="ant">
+<h2 class="eyebrow scan">02 / Antena</h2>
 <article class="proj xl">
-<div class="name"><h3 class="shell" data-name="Antena"><a href="https://github.com/Logaric01000001/antena-arch"><span>Antena</span></a></h3><span class="tag">Known limit</span></div>
+<h3 class="pn"><a href="https://github.com/Logaric01000001/antena-arch">Antena</a></h3>
 <p class="stack">Python · GTK4 · NetworkManager</p>
 <p>A desktop app that shows what state your USB Wi-Fi adapter is in, what is missing, and walks you through the setup. It has a GTK interface and a command-line version.</p>
-<p class="limit">Checked on one real adapter (AIC8800D80). The rest of the catalog is only tested with simulations.</p>
-<figure class="fig"><img src="assets/antena-home.png" width="1040" height="700" alt="Antena showing the diagnostics of a Wi-Fi adapter" loading="lazy"><figcaption>fig. 1 — antena-home.png · 1040×700</figcaption></figure>
+<p class="limit" id="antena-limit"><span class="lb"><i class="led"></i>Known limit</span>Checked on one real adapter (AIC8800D80). The rest of the catalog is only tested with simulations.</p>
 <a class="repo" href="https://github.com/Logaric01000001/antena-arch">repo<span class="sr"> Antena</span> ↗</a>
 </article>
+<figure class="dev"><div class="frame"><a href="assets/antena-home.png"><img src="assets/antena-home.png" width="1040" height="700" alt="Antena showing the diagnostics of a Wi-Fi adapter" loading="lazy"></a><span class="veil" aria-hidden="true"></span><svg class="dr" aria-hidden="true"><rect pathLength="1"/></svg></div>
+<p class="cota" aria-hidden="true"><span>↔ 1040 × 700 px</span></p>
+<figcaption>fig. 1 — antena-home.png</figcaption></figure>
+<figure class="term win dk" data-term><figcaption class="tb"><span>tty0 — antena</span><span>sample output · simulated adapter</span></figcaption><pre><code><span class="l"><span class="p">$</span> antena --diagnose</span><span class="l"><span class="m">[OK]</span> Privileged component
+        pkexec + antena-helper</span><span class="l"><span class="m">[OK]</span> NetworkManager
+        running</span><span class="l"><span class="m">[OK]</span> Device present
+        a69c:8d83</span><span class="l"><span class="m">[OK]</span> Identification
+        AIC8800D80 · confirmed</span><span class="l"><span class="m">[OK]</span> System dependencies
+        kernel 7.2.11-arch1-1</span><span class="l"><span class="m">[OK]</span> Storage mode
+        operational</span><span class="l"><span class="m">[OK]</span> Driver installed
+        aic8800_fdrv</span><span class="l"><span class="m">[OK]</span> Kernel headers
+        linux-headers</span><span class="l"><span class="m">[OK]</span> DKMS state
+        6.4.3.0@7.2.11-arch1-1: installed</span><span class="l"><span class="m">[OK]</span> Firmware
+        /usr/lib/firmware/aic8800D80</span><span class="l"><span class="m">[OK]</span> Driver loaded
+        aic8800_fdrv</span><span class="l"><span class="m">[OK]</span> Wireless interface
+        wlan1 · phy1</span><span class="l"><span class="m">[OK]</span> Radio block
+        phy1</span><span class="l"><span class="m">[OK]</span> NetworkManager management
+        disconnected</span><span class="l"><span class="m">[OK]</span> Tested kernel
+        7.2.11-arch1-1</span><span class="l f">We found no problems.<i class="caret">▍</i></span></code></pre></figure>
+</div>
 </section>
-<section class="scene" id="banco" data-s>
-<span class="rule" data-draw aria-hidden="true"></span>
-<h2 class="eyebrow">02 / Test bench</h2>
-<article class="proj row">
-<span class="idx">02.1</span>
-<div class="name"><h3 class="shell" data-name="logscope"><a href="https://github.com/Logaric01000001/logscope"><span>logscope</span></a></h3><span class="tag">Known limit</span></div>
-<p class="stack">Python · CLI</p>
-<p>Reads an SSH log and tells you who is trying to get in: which IPs fail most, which usernames they try, and logins that worked after earlier failures.</p>
-<p class="limit">Tested on a synthetic sample, not on large production logs.</p>
-<a class="repo" href="https://github.com/Logaric01000001/logscope">repo<span class="sr"> logscope</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.2</span>
-<div class="name"><h3 class="shell" data-name="archcheck"><a href="https://github.com/Logaric01000001/archcheck"><span>archcheck</span></a></h3><span class="tag">Known limit</span></div>
-<p class="stack">Python · CLI · Arch Linux</p>
-<p>One command that checks an Arch system: orphan packages, failed services, pending updates, leftover .pacnew files and disk space. It only reports; it never changes anything.</p>
-<p class="limit">The pacman checks are tested with simulated output, not on many real installs yet.</p>
-<a class="repo" href="https://github.com/Logaric01000001/archcheck">repo<span class="sr"> archcheck</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.3</span>
-<div class="name"><h3 class="shell" data-name="MyDotfiles"><a href="https://github.com/Logaric01000001/MyDotfiles"><span>MyDotfiles</span></a></h3><span class="tag">Known limit</span></div>
-<p class="stack">Arch Linux · Niri · Bash</p>
-<p>My Arch setup (Niri, Noctalia, Kitty, Zsh) with an installer. It is meant as a reference: read it and copy what you like.</p>
-<p class="limit">The installer changes packages and services, so read it before running it.</p>
-<a class="repo" href="https://github.com/Logaric01000001/MyDotfiles">repo<span class="sr"> MyDotfiles</span> ↗</a>
-</article>
-<article class="proj row">
-<span class="idx">02.4</span>
-<div class="name"><h3 class="shell" data-name="EM"><a href="https://github.com/Logaric01000001/EM"><span>EM</span></a></h3><span class="tag">Known limit</span></div>
-<p class="stack">JavaScript · Express</p>
-<p>A small Express prototype that receives emergency-admission events, checks insurance policy records and builds the notifications.</p>
-<p class="limit">A learning project with synthetic data. No authentication, not for real use.</p>
-<a class="repo" href="https://github.com/Logaric01000001/EM">repo<span class="sr"> EM</span> ↗</a>
-</article>
+<section class="scene con" id="consola" data-s>
+<div class="cs">
+<h2 class="eyebrow scan">03 / Console</h2>
+<div class="tabs" role="tablist" aria-label="Terminal sessions"><button type="button" role="tab" id="tab1" aria-selected="true" aria-controls="ses1">tty1 logscope</button><button type="button" role="tab" id="tab2" aria-selected="false" tabindex="-1" aria-controls="ses2">tty2 archcheck</button></div>
+<div class="sg">
+<div class="ses" id="ses1"><article class="proj" id="logscope"><h3 class="pn"><a href="https://github.com/Logaric01000001/logscope">logscope</a></h3><p class="stack">Python · CLI</p><p>Reads an SSH log and tells you who is trying to get in: which IPs fail most, which usernames they try, and logins that worked after earlier failures.</p><p class="limit" id="logscope-limit"><span class="lb"><i class="led"></i>Known limit</span>Tested on a synthetic sample, not on large production logs.</p><a class="repo" href="https://github.com/Logaric01000001/logscope">repo<span class="sr"> logscope</span> ↗</a></article><figure class="term win dk"><figcaption class="tb"><span>tty1 — logscope</span><span>sample output · synthetic data — not a real run</span></figcaption><pre><code><span class="l"><span class="p">$</span> python3 -m logscope tests/sample_auth.log</span><span class="l">SSH events matched:   10
+Failed attempts:      7
+Accepted logins:      2</span><span class="l">Top source IPs (failed attempts):
+      <b class="h">5  203.0.113.7</b>
+      1  198.51.100.4
+      1  203.0.113.99</span><span class="l">Top usernames tried:
+      3  root
+      1  admin
+      1  test
+      1  alice
+      1  oracle</span><span class="l">IPs at or above 5 failures: <b class="h">203.0.113.7</b></span><span class="l">Accepted logins from an IP that failed earlier (review manually):
+  <b class="h">Dec  9 10:02:30  alice from 198.51.100.4 (1 failures before)</b></span><span class="l f"><span class="p">$</span> <i class="caret">▍</i></span></code></pre></figure><p class="ann"># a lead to review, not proof of a compromise</p></div>
+<div class="ses" id="ses2"><article class="proj" id="archcheck"><h3 class="pn"><a href="https://github.com/Logaric01000001/archcheck">archcheck</a></h3><p class="stack">Python · CLI · Arch Linux</p><p>One command that checks an Arch system: orphan packages, failed services, pending updates, leftover .pacnew files and disk space. It only reports; it never changes anything.</p><p class="limit" id="archcheck-limit"><span class="lb"><i class="led"></i>Known limit</span>The pacman checks are tested with simulated output, not on many real installs yet.</p><a class="repo" href="https://github.com/Logaric01000001/archcheck">repo<span class="sr"> archcheck</span> ↗</a></article><figure class="term win dk"><figcaption class="tb"><span>tty2 — archcheck</span><span>sample output · synthetic data — not a real run</span></figcaption><pre><code><span class="l"><span class="p">$</span> python3 -m archcheck</span><span class="l"><b class="h">[warn]</b> orphans       2 orphaned package(s)
+         - example-lib
+         - example-tool</span><span class="l"><span class="m">[ ok ]</span> failed-units  no failed systemd units</span><span class="l"><b class="h">[warn]</b> updates       2 update(s) pending
+         - example-pkg 1.0-1 -&gt; 1.1-1
+         - example-core 2.3-1 -&gt; 2.4-1</span><span class="l"><span class="m">[ ok ]</span> foreign       0 package(s) not from the official repos</span><span class="l"><b class="h">[warn]</b> pacnew        1 config file(s) to review
+         - /etc/pacman.conf.pacnew</span><span class="l"><span class="m">[ ok ]</span> disk          / is 42% full</span><span class="l"><span class="p">$</span> echo $?
+1</span><span class="l f"><span class="p">$</span> <i class="caret">▍</i></span></code></pre></figure><p class="ann"># only reports; never changes anything</p></div>
+</div>
+</div>
 </section>
-<section class="scene inv" id="nota" data-s data-draw>
-<p class="eyebrow">03 / Writing</p>
-<h2 class="rv"><span class="ln"><span>Seeing a USB ID</span></span> <span class="ln"><span>does not mean</span></span> <span class="ln"><span>a Wi-Fi adapter works.</span></span></h2>
+<section class="scene desk" id="escritorio" data-s>
+<div class="ds">
+<h2 class="eyebrow scan">04 / Desktop</h2>
+<div class="niri" id="mydotfiles" tabindex="0" role="region" aria-label="MyDotfiles desktop illustration, scrolling columns"><p class="ws" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></p><ol class="strip"><li class="col"><div class="cb">kitty</div><div><p class="pr" aria-hidden="true"><span class="p">~ ❯</span> <i class="caret">▍</i></p><h3 class="pn"><a href="https://github.com/Logaric01000001/MyDotfiles">MyDotfiles</a></h3><p class="stack">Arch Linux · Niri · Bash</p><p>My Arch setup (Niri, Noctalia, Kitty, Zsh) with an installer. It is meant as a reference: read it and copy what you like.</p></div></li><li class="col"><div class="cb">README.md</div><div><dl><dt>Desktop</dt><dd>config.kdl, noctalia/, rofi/</dd><dt>Terminal and shell</dt><dd>kitty/, zsh/, shell/, fastfetch/</dd><dt>Appearance</dt><dd>gtk/, Kvantum/, wallpapers/</dd><dt>Utilities</dt><dd>scripts/</dd><dt>System</dt><dd>systemd/</dd></dl></div></li><li class="col"><div class="cb">install.sh</div><div><p class="limit" id="mydotfiles-limit"><span class="lb"><i class="led"></i>Known limit</span>The installer changes packages and services, so read it before running it.</p></div></li><li class="col"><div class="cb">github.com</div><div><a class="repo big" href="https://github.com/Logaric01000001/MyDotfiles">repo<span class="sr"> MyDotfiles</span> ↗</a></div></li></ol></div>
+<p class="lab">illustration · not a screenshot</p>
+</div>
+</section>
+<section class="scene flow" id="flujo" data-s>
+<h2 class="eyebrow scan">05 / Flow</h2>
+<div class="fl">
+<article class="proj" id="em"><h3 class="pn"><a href="https://github.com/Logaric01000001/EM">EM</a></h3><p class="stack">JavaScript · Express</p><p>A small Express prototype that receives emergency-admission events, checks insurance policy records and builds the notifications.</p><p class="limit" id="em-limit"><span class="lb"><i class="led"></i>Known limit</span>A learning project with synthetic data. No authentication, not for real use.</p><a class="repo" href="https://github.com/Logaric01000001/EM">repo<span class="sr"> EM</span> ↗</a></article>
+<figure class="fig"><svg viewBox="0 0 320 288" role="img" aria-label="Event flow: a POST request reaches the server, the server checks the policy records, and two notification payloads come back."><path class="tr" d="M20 36V252"/><path id="ep" d="M20 36V252"/><rect class="nb" x="44" y="6" width="272" height="60"/><text class="nt" x="58" y="32">POST /api/webhook/emergencia</text><text class="ns" x="58" y="50">pacienteId · diagnostico · hospital</text><rect class="nb" x="44" y="114" width="272" height="60"/><text class="nt" x="58" y="140">policy records</text><text class="ns" x="58" y="158">local JSON files</text><rect class="nb" x="44" y="222" width="272" height="60"/><text class="nt" x="58" y="248">notification payloads</text><text class="ns" x="58" y="266">hospital + insurer</text><circle class="nd" cx="20" cy="36" r="5"/><circle class="nd" cx="20" cy="144" r="5"/><circle class="nd" cx="20" cy="252" r="5"/><g class="pk"><circle class="pg" r="12"/><circle r="5"/></g></svg><figcaption>illustration · synthetic data, not for real use</figcaption></figure>
+<figure class="term win dk"><figcaption class="tb"><span>request</span><span>request template · synthetic data, not for real use</span></figcaption><pre><code>POST /api/webhook/emergencia
+{
+  "pacienteId": "SYNTHETIC-0001",
+  "diagnostico": "synthetic diagnosis",
+  "hospital": "Demo facility"
+}</code></pre></figure>
+<p class="ann">The two payloads go back to the web interface. This is not delivery to real hospital or insurance systems.</p>
+</div>
+</section>
+<section class="scene say" id="nota" data-s>
+<p class="eyebrow">06 / Writing</p>
+<p class="sh" aria-hidden="true">$ lsusb<br>… ID ····:····</p>
+<h2 class="scan"><span class="ln">Seeing a USB ID</span> <span class="ln">does not mean</span> <span class="ln">a Wi-Fi adapter works.</span></h2>
 <a class="tl" href="https://github.com/Logaric01000001/Logaric01000001/blob/main/notes/wifi-detection-vs-support.md">Read the note ↗</a>
-</section>
-<section class="scene end" id="contacto" data-s>
-<p class="eyebrow">04 / Contact</p>
-<h2 class="rv" data-draw><span class="ln"><span>5</span></span> <span class="ln"><span>projects.</span></span> <span class="ln"><span>5</span></span> <span class="ln"><span>known</span></span> <span class="ln"><span>limits.</span></span> <span class="fin"><span class="ln"><span>All</span></span> <span class="ln"><span>public.</span></span></span></h2>
+</section><section class="scene end" id="contacto" data-s>
+<p class="eyebrow">07 / Contact</p>
+<h2 class="scan"><span class="l">5</span> <span class="l">projects.</span> <span class="l">5</span> <span class="l">known</span> <span class="l">limits.</span> <span class="l">All</span> <span class="l">public.</span></h2>
+<ol class="leds" aria-label="Known limits"><li><a href="#antena-limit"><i class="led"></i><span>Antena</span></a></li><li><a href="#logscope-limit"><i class="led"></i><span>logscope</span></a></li><li><a href="#archcheck-limit"><i class="led"></i><span>archcheck</span></a></li><li><a href="#mydotfiles-limit"><i class="led"></i><span>MyDotfiles</span></a></li><li><a href="#em-limit"><i class="led"></i><span>EM</span></a></li></ol>
 <p>I'm on GitHub. If you find a bug or have a question about any project, open an issue. English or Spanish is fine.</p>
 <a class="pill" href="https://github.com/Logaric01000001">Open an issue on GitHub ↗</a><br>
 <a class="tl" href="https://github.com/Logaric01000001">github.com/Logaric01000001</a>
-</section>
-</main>
-<footer><p>Plain HTML and CSS, ~1 KB of JS, no trackers. <a href="https://github.com/Logaric01000001/Portafolio">Source</a></p></footer>
-</div>
-</div>
+</section></main>
+<footer class="foot"><p>Hand-written HTML, CSS and JS: 17.7 KB of JS, 19.1 KB of CSS, 40.8 KB of fonts, unminified. No libraries, no trackers. <a href="https://github.com/Logaric01000001/Portafolio">Source</a></p></footer>
 </body>
 </html>
