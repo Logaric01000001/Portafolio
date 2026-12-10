@@ -16,7 +16,7 @@ export function start(){
     busy=0;if(!ready){ready=1;d.classList.add('lid-on')}
     cs.push(m.ms);if(cs.length>=60){cs.sort((a,b)=>a-b);cost=cs[30];cs.length=0}};
   const meas=()=>{
-    if(!w)return;const sr=st.getBoundingClientRect(),cb=new Float32Array(20);W=st.clientWidth;H=st.clientHeight;
+    if(!w)return;const sr=st.getBoundingClientRect(),cb=new Float32Array(24);W=st.clientWidth;H=st.clientHeight;
     k=(lite?1:Math.min(devicePixelRatio||1,1.5))*scale;
     const b=sp.getBoundingClientRect();
     chips.forEach((li,i)=>{const r=li.getBoundingClientRect();cb.set([r.left-sr.left,r.top-sr.top,r.width,r.height],i*4)});

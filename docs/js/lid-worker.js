@@ -2,7 +2,7 @@
 const VS='#version 300 es\nvoid main(){vec2 v=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(v*2.-1.,0,1);}';
 const FS=`#version 300 es
 precision highp float;
-uniform vec2 R,L;uniform float K,T,r,Sm,Of,Cr,A;uniform vec4 C[5];
+uniform vec2 R,L;uniform float K,T,r,Sm,Of,Cr,A;uniform vec4 C[6];
 uniform vec3 kc,kb,kt,kl;
 out vec4 o;
 float hs(vec2 c){vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
@@ -16,7 +16,7 @@ vec3 board(vec2 p){
   float l=ln(d,.75);
   float ph=fract(r*7.+T*.12-(p.x+p.y)/900.);
   float cm=0.,rim=0.,pins=0.;
-  for(int i=0;i<5;i++){float s=sb(p,C[i]);cm=max(cm,1.-smoothstep(5.,7.,s));rim=max(rim,ln(abs(s-8.),.75));
+  for(int i=0;i<6;i++){float s=sb(p,C[i]);cm=max(cm,1.-smoothstep(5.,7.,s));rim=max(rim,ln(abs(s-8.),.75));
     vec2 e=abs(p-C[i].xy-C[i].zw*.5)-C[i].zw*.5;float t=e.x>e.y?abs(fract(p.y/10.)-.5):abs(fract(p.x/10.)-.5);
     pins=max(pins,step(t,.12)*step(0.,s)*step(s,8.));}
   l*=1.-cm;

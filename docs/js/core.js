@@ -46,7 +46,7 @@ if(pin){
   req();
 }
 /* índice vivo por IO (en off también marca la placa) */
-const IDS=['antena','consola','escritorio','flujo','nota','contacto'],map={init:0,placa:1};IDS.forEach((k,i)=>map[k]=i+2);
+const IDS=['antena','consola','escritorio','flujo','rayo','nota','contacto'],map={init:0,placa:1};IDS.forEach((k,i)=>map[k]=i+2);
 if(!pin)new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)setIx(0)}),{rootMargin:'-45% 0px -50% 0px'}).observe(document.querySelector('.copy'));
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)setIx(map[x.target.id])}),{rootMargin:'-45% 0px -50% 0px'});
 IDS.forEach(i=>io.observe(document.getElementById(i)));

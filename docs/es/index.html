@@ -27,7 +27,7 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="bar dk">
 <a class="word" href="#init">Logaric</a>
-<nav class="ix" aria-label="Secciones"><ol><li><a href="#init" aria-current="true">00 init</a></li><li><a href="#placa">01 placa</a></li><li><a href="#antena">02 antena</a></li><li><a href="#consola">03 consola</a></li><li><a href="#escritorio">04 escritorio</a></li><li><a href="#flujo">05 flujo</a></li><li><a href="#nota">06 nota</a></li><li><a href="#contacto">07 contacto</a></li></ol></nav>
+<nav class="ix" aria-label="Secciones"><ol><li><a href="#init" aria-current="true">00 init</a></li><li><a href="#placa">01 placa</a></li><li><a href="#antena">02 antena</a></li><li><a href="#consola">03 consola</a></li><li><a href="#escritorio">04 escritorio</a></li><li><a href="#flujo">05 flujo</a></li><li><a href="#rayo">06 rayo</a></li><li><a href="#nota">07 nota</a></li><li><a href="#contacto">08 contacto</a></li></ol></nav>
 <nav class="lang" aria-label="Idioma"><span aria-current="page">ES</span><span aria-hidden="true">/</span><a href="../" hreflang="en" lang="en" aria-label="English">EN</a></nav>
 </header>
 <main id="main">
@@ -39,12 +39,12 @@
 <p class="eyebrow up">Logaric — Autodidacta · Linux · Servidores · Seguridad</p>
 <h1><span class="ln"><span class="sp" data-t="Abro las"><span>Abro las</span></span></span> <span class="ln dn">cosas para</span> <span class="ln dn">ver cómo</span> <span class="ln dn">funcionan.</span></h1>
 <p class="lead dn">Linux, servidores, seguridad. Aprendo construyendo herramientas pequeñas y anotando lo que descubro.</p>
-<p class="stat dn">5 proyectos públicos · 5 límites conocidos</p>
+<p class="stat dn">6 proyectos públicos · 6 límites conocidos</p>
 <div class="cta dn"><a class="pill" href="#placa">Ver los proyectos ↓</a><a class="tl" href="https://github.com/Logaric01000001">GitHub ↗</a></div>
 </div>
 <div class="placa">
 <p class="eyebrow">01 / Proyectos</p>
-<ol aria-label="Proyectos"><li data-k="0" class="c-antena"><a class="chip" href="#antena"><span class="cn">Antena</span><span class="cs">Python · GTK4 · NetworkManager</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="1" class="c-logscope"><a class="chip" href="#logscope"><span class="cn">logscope</span><span class="cs">Python · CLI</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="2" class="c-archcheck"><a class="chip" href="#archcheck"><span class="cn">archcheck</span><span class="cs">Python · CLI · Arch Linux</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="3" class="c-mydotfiles"><a class="chip" href="#mydotfiles"><span class="cn">MyDotfiles</span><span class="cs">Arch Linux · Niri · Bash</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="4" class="c-em"><a class="chip" href="#em"><span class="cn">EM</span><span class="cs">JavaScript · Express</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li></ol>
+<ol aria-label="Proyectos"><li data-k="0" class="c-antena"><a class="chip" href="#antena"><span class="cn">Antena</span><span class="cs">Python · GTK4 · NetworkManager</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="1" class="c-logscope"><a class="chip" href="#logscope"><span class="cn">logscope</span><span class="cs">Python · CLI</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="2" class="c-archcheck"><a class="chip" href="#archcheck"><span class="cn">archcheck</span><span class="cs">Python · CLI · Arch Linux</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="3" class="c-mydotfiles"><a class="chip" href="#mydotfiles"><span class="cn">MyDotfiles</span><span class="cs">Arch Linux · Niri · Bash</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="4" class="c-em"><a class="chip" href="#em"><span class="cn">EM</span><span class="cs">JavaScript · Express</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li><li data-k="5" class="c-rayo"><a class="chip" href="#rayo"><span class="cn">Rayo</span><span class="cs">Python · CLI · GGUF</span><span class="cl"><i class="led"></i>1 límite conocido</span></a></li></ol>
 <p class="pnote">Estos son los proyectos que más me gusta mostrar. Todo es público, así que puedes leer el código.</p>
 </div>
 </div>
@@ -128,19 +128,29 @@ Accepted logins:      2</span><span class="l">Top source IPs (failed attempts):
 <p class="ann">Las dos notificaciones vuelven a la interfaz web. No es una entrega a sistemas reales de hospitales ni aseguradoras.</p>
 </div>
 </section>
+<section class="scene rayo" id="rayo" data-s>
+<h2 class="eyebrow scan">06 / Rayo</h2>
+<div class="fl">
+<article class="proj" id="rayo-proj"><h3 class="pn"><a href="https://github.com/Logaric01000001/rayo">Rayo</a></h3><p class="stack">Python · CLI · GGUF</p><p>Un solo comando que alquila una GPU barata en Vast.ai, carga cualquier modelo GGUF y lo conecta a tu agente de código (OpenCode, Claude Code, Hermes, OpenClaw). La API queda detrás de un túnel SSH y pagas solo mientras exista la GPU.</p><p class="limit" id="rayo-limit"><span class="lb"><i class="led"></i>Límite conocido</span>Versión 0.1.0, sin probar de punta a punta en hosts reales. La autodestrucción solo existe para Vast.ai: revisa <code>rayo status</code>.</p><a class="repo" href="https://github.com/Logaric01000001/rayo">repo<span class="sr"> Rayo</span> ↗</a></article>
+<figure class="term win dk"><figcaption class="tb"><span>tty3 — rayo</span><span>comandos del README · no es una ejecución real</span></figcaption><pre><code>$ rayo up someuser/Some-Model-GGUF:Q4_K_M --ctx 32768 --max-price 0.8
+$ rayo status
+$ rayo down</code></pre></figure>
+<p class="ann"><code>rayo down</code> cierra el túnel y destruye la instancia, lo que detiene el cobro. Los hosts de Vast.ai son máquinas de terceros: no les envíes secretos.</p>
+</div>
+</section>
 <section class="scene say" id="nota" data-s>
-<p class="eyebrow">06 / Escritos</p>
+<p class="eyebrow">07 / Escritos</p>
 <p class="sh" aria-hidden="true">$ lsusb<br>… ID ····:····</p>
 <h2 class="scan"><span class="ln">Ver un ID USB</span> <span class="ln">no significa que</span> <span class="ln">un adaptador Wi-Fi funcione.</span></h2>
 <a class="tl" href="https://github.com/Logaric01000001/Logaric01000001/blob/main/notes/wifi-detection-vs-support.md">Lee la nota ↗</a>
 </section><section class="scene end" id="contacto" data-s>
-<p class="eyebrow">07 / Contacto</p>
-<h2 class="scan"><span class="l">5</span> <span class="l">proyectos.</span> <span class="l">5</span> <span class="l">límites</span> <span class="l">conocidos.</span> <span class="l">Todo</span> <span class="l">público.</span></h2>
-<ol class="leds" aria-label="Límites conocidos"><li><a href="#antena-limit"><i class="led"></i><span>Antena</span></a></li><li><a href="#logscope-limit"><i class="led"></i><span>logscope</span></a></li><li><a href="#archcheck-limit"><i class="led"></i><span>archcheck</span></a></li><li><a href="#mydotfiles-limit"><i class="led"></i><span>MyDotfiles</span></a></li><li><a href="#em-limit"><i class="led"></i><span>EM</span></a></li></ol>
+<p class="eyebrow">08 / Contacto</p>
+<h2 class="scan"><span class="l">6</span> <span class="l">proyectos.</span> <span class="l">6</span> <span class="l">límites</span> <span class="l">conocidos.</span> <span class="l">Todo</span> <span class="l">público.</span></h2>
+<ol class="leds" aria-label="Límites conocidos"><li><a href="#antena-limit"><i class="led"></i><span>Antena</span></a></li><li><a href="#logscope-limit"><i class="led"></i><span>logscope</span></a></li><li><a href="#archcheck-limit"><i class="led"></i><span>archcheck</span></a></li><li><a href="#mydotfiles-limit"><i class="led"></i><span>MyDotfiles</span></a></li><li><a href="#em-limit"><i class="led"></i><span>EM</span></a></li><li><a href="#rayo-limit"><i class="led"></i><span>Rayo</span></a></li></ol>
 <p>Estoy en GitHub. Si encuentras un error o tienes una duda sobre algún proyecto, abre un issue. Puedes escribir en español o inglés.</p>
 <a class="pill" href="https://github.com/Logaric01000001">Abre un issue en GitHub ↗</a><br>
 <a class="tl" href="https://github.com/Logaric01000001">github.com/Logaric01000001</a>
 </section></main>
-<footer class="foot"><p>HTML, CSS y JS escritos a mano: 17.7 KB de JS, 21.4 KB de CSS, 40.8 KB de fuentes, sin minificar. Sin librerías, sin rastreadores. <a href="https://github.com/Logaric01000001/Portafolio">Código</a></p></footer>
+<footer class="foot"><p>HTML, CSS y JS escritos a mano: 17.7 KB de JS, 21.5 KB de CSS, 40.8 KB de fuentes, sin minificar. Sin librerías, sin rastreadores. <a href="https://github.com/Logaric01000001/Portafolio">Código</a></p></footer>
 </body>
 </html>

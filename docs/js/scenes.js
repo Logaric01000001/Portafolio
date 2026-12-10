@@ -1,4 +1,4 @@
-/* Escenas 02–07: pins por scroll (un solo rAF), terminales, costura chip→marco, tira Niri, flujo EM y LEDs. */
+/* Escenas 02–08: pins por scroll (un solo rAF), terminales, costura chip→marco, tira Niri, flujo EM y LEDs. */
 import {term} from './term.js';
 const A=s=>[...document.querySelectorAll(s)],$=s=>document.querySelector(s),cl=(x,a=0,b=1)=>x<a?a:x>b?b:x;
 export function init(S,fx){
